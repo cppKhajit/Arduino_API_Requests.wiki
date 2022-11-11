@@ -16,6 +16,8 @@ As far as you wish to! This repo is intended to be a starting point, and the usi
 
 Feel free to contact me regarding any queries you may have. 
 
-<img src="https://user-images.githubusercontent.com/69996751/201330573-1375ae3f-c52f-4acb-b74a-29a4f87b109b.png" width="600">
+<p align="center">
+<img width="600" src="https://user-images.githubusercontent.com/69996751/201330573-1375ae3f-c52f-4acb-b74a-29a4f87b109b.png">
+</p>
 
 
