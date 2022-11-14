@@ -20,4 +20,11 @@ Feel free to contact me regarding any queries you may have.
 <img width="600" src="https://user-images.githubusercontent.com/69996751/201330573-1375ae3f-c52f-4acb-b74a-29a4f87b109b.png">
 </p>
 
+## Creating a new Flutter Project
+To create a new Flutter project while specifying the domain name, I've found the best command to be the one given used below:
+```
+flutter create --pub my_notes_app --org com.my_domain
+```
+The app files are populated inside a newly created directory specified by the ```--pub``` tag (for e.g., inside the ```my_notes_app``` folder). Remember that the names for both the domain as well as the app name has to be in all lowercase, and without spaces. 
+
 
