@@ -33,7 +33,10 @@ The application uses libraries that enable the addition of switches, sliders and
 $ flutter pub add syncfusion_flutter_gauges
 $ flutter pub add syncfusion_flutter_sliders
 $ flutter pub add switcher_button
-$ flutter pub add http    # this allows to use HTTP resources
+
+# these allow to use HTTP resources
+$ flutter pub add http    
+$ flutter pub add shared_preferences
 ```
 These will add line like this to the package's ```pubspec.yaml``` file.
 ```yaml
