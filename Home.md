@@ -23,8 +23,21 @@ Feel free to contact me regarding any queries you may have.
 ## Creating a new Flutter Project
 To create a new Flutter project while specifying the domain name, I've found the best command to be the one given used below:
 ```
-flutter create --pub my_notes_app --org com.my_domain
+$ flutter create --pub my_notes_app --org com.my_domain
 ```
 The app files are populated inside a newly created directory specified by the ```--pub``` tag (for e.g., inside the ```my_notes_app``` folder). Remember that the names for both the domain as well as the app name has to be in all lowercase, and without spaces. 
+
+## List of used libraries
+The application uses libraries that enable the addition of switches, sliders and buttons. They would need to be installed through Flutter, if not present already, and then imported into your code. In a new terminal, run the following commands: 
+```
+$ flutter pub add syncfusion_flutter_gauges
+$ flutter pub add syncfusion_flutter_sliders
+$ flutter pub add switcher_button
+```
+These will add line like this to the package's ```pubspec.yaml``` file.
+```yaml
+dependencies:
+  syncfusion_flutter_gauges: ^20.3.57
+```
 
 
