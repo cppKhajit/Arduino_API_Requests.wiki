@@ -33,7 +33,7 @@ The application uses libraries that enable the addition of switches, sliders and
 $ flutter pub add syncfusion_flutter_gauges
 $ flutter pub add syncfusion_flutter_sliders
 $ flutter pub add switcher_button
-$ flutter pub add uuid_type
+$ flutter pub add led_bulb_indicator
 
 # these allow to use HTTP resources
 $ flutter pub add http    
