@@ -38,6 +38,7 @@ $ flutter pub add led_bulb_indicator
 # these allow to use HTTP resources
 $ flutter pub add http    
 $ flutter pub add shared_preferences
+$ flutter pub add flutter_secure_storage
 ```
 These will add line like this to the package's ```pubspec.yaml``` file.
 ```yaml
